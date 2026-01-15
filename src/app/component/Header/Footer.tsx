@@ -135,7 +135,7 @@ const Footer: React.FC = () => {
                   className="h-5 w-5 text-orange-500 mr-3 flex-shrink-0"
                   aria-hidden="true"
                 />
-                <a href='mailto:expandotofficial@gmail.com' className="text-gray-600">expandotofficial@gmail.com</a>
+                <a href='mailto:expandotofficial@gmail.com' className="text-gray-600">expandotofficial<br/>@gmail.com</a>
               </li>
             </ul>
           </div>
